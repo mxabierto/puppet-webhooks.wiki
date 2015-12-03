@@ -4,6 +4,12 @@ cp env.example .env
 vi .env
 ```
 
+## Set webhooks
+_See: https://github.com/mxabierto/puppet-webhooks/blob/master/README_GITHUB.md_
+
+Remember to set the hook url to your-endpoint**/event/github**
+
+
 ## Use ruby > 2.0
 ```bash
 rbenv local 2.0.0-p247
